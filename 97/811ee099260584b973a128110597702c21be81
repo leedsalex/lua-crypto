@@ -1,0 +1,33 @@
+run_tests.sh
+  s_47bf081d8c2abd::t_7ee4bc3c5bf085 17,63,159
+src/crypto/ecdsa.lua
+  s_47bf081d8c2abd::t_036e457240c7b5 1-310
+src/crypto/p256.lua
+  s_47bf081d8c2abd::t_da9e30ed6cb5c0 4
+README.md
+  s_47bf081d8c2abd::t_8cfc1f261c9722 36,220-230
+src/crypto/init.lua
+  s_47bf081d8c2abd::t_a1be56c3515fce 6,80-83
+CLAUDE.md
+  s_47bf081d8c2abd::t_e7ed594136e754 27,215-218
+test/with_tests.lua
+  s_47bf081d8c2abd::t_db6a72d8ce4583 25
+test/test_ecdsa.lua
+  s_47bf081d8c2abd::t_9e0197a955b131 1-322
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97811ee099260584b973a128110597702c21be81",
+  "prompts": {},
+  "sessions": {
+    "s_47bf081d8c2abd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1d0968e5-4842-45f3-8493-253a31e09338",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
