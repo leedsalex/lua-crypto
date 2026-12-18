@@ -1,0 +1,79 @@
+CLAUDE.md
+  s_c3ac27537d9516::t_703742937e5a08 11,174-177
+  s_1ec22ebc39f35c::t_0d19b32fa96532 12,164
+README.md
+  s_c3ac27537d9516::t_2e5b5eb792387f 29,196-199
+  s_c3ac27537d9516::t_92b4beac507f71 7-10
+  s_1ec22ebc39f35c::t_ad350dca87c5a1 27,200-203
+  s_83d7d3b407d2bc::t_dc8ebdb6080a31 44,242-248
+bench/bench_md5.lua
+  s_c1a6716814b827::t_1500e1f1b64afd 1-44
+run_tests.sh
+  s_c3ac27537d9516::t_bf1e8a1def0125 147
+  s_1ec22ebc39f35c::t_877b745998494b 148
+src/crypto/init.lua
+  s_c3ac27537d9516::t_8eebca21d8adb4 3,39-40
+  s_1ec22ebc39f35c::t_5d17e964cd33a1 41-42
+src/crypto/md5.lua
+  s_c3ac27537d9516::t_d6f0de5aa3fb97 1-37,39-139,141-236
+  s_c3ac27537d9516::t_20e378639fabc0 38,140
+test/test_md5.lua
+  s_c1a6716814b827::t_16d9d1b0cc8dd4 1-252
+test/with_tests.lua
+  s_c3ac27537d9516::t_b7c1a9e70ffb2c 13,40
+  s_1ec22ebc39f35c::t_da085283419fbb 14,41
+  s_83d7d3b407d2bc::t_30c8ec13127893 56
+bench/bench_sha1.lua
+  s_1ec22ebc39f35c::t_3850293e0ac396 1-44
+src/crypto/sha1.lua
+  s_1ec22ebc39f35c::t_be44a4cc1ebf09 1,3-10,11-20,22-50,51-106,112-149,155-173
+  s_83d7d3b407d2bc::t_f4c9b1f8de19ff 2,21,107-111,150-154
+test/test_sha1.lua
+  s_1ec22ebc39f35c::t_37f4787151d4e5 1-217
+bench/bench_rsa.lua
+  s_83d7d3b407d2bc::t_3638074551b671 1,3-5,9-10,13-15,27-36
+src/crypto/rsa.lua
+  s_83d7d3b407d2bc::t_d469354bc79918 520-522,526,551-553,559,563,568-571,577-580,584-586,591,596,598-599,601,603-644,646-650,652-660,663-666,668-670,672-794,797-804,806-830,835-875,878-880
+test/test_rsa.lua
+  s_83d7d3b407d2bc::t_0b3583bf9f5d6c 42-199,380-762
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "35a94b5c6bea2e25e4bef3447a8f491c73f14faa",
+  "prompts": {},
+  "sessions": {
+    "s_1ec22ebc39f35c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2b74789d-9910-4a01-bdae-7c025c839ec1",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    },
+    "s_83d7d3b407d2bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4297bdf7-4e91-4632-b853-e8e49cdf6478",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    },
+    "s_c1a6716814b827": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e17d200c-3cf1-4200-a2eb-d05ad6e0e37b",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    },
+    "s_c3ac27537d9516": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0cc95dd3-7653-4b0b-b4dd-010c4517d2b9",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
