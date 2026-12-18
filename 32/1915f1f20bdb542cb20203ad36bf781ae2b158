@@ -1,0 +1,62 @@
+CLAUDE.md
+  s_c3ac27537d9516::t_703742937e5a08 11,178-181
+  s_1ec22ebc39f35c::t_50caee77c25b09 12,167-170
+README.md
+  s_c3ac27537d9516::t_2e5b5eb792387f 29,196-199
+  s_c3ac27537d9516::t_92b4beac507f71 7-10
+  s_1ec22ebc39f35c::t_ad350dca87c5a1 27,200-203
+bench/bench_md5.lua
+  s_c1a6716814b827::t_1500e1f1b64afd 1-44
+run_tests.sh
+  s_c3ac27537d9516::t_bf1e8a1def0125 147
+  s_1ec22ebc39f35c::t_877b745998494b 148
+src/crypto/init.lua
+  s_c3ac27537d9516::t_8eebca21d8adb4 3,39-40
+  s_1ec22ebc39f35c::t_5d17e964cd33a1 41-42
+src/crypto/md5.lua
+  s_c3ac27537d9516::t_d6f0de5aa3fb97 1-37,39-139,141-236
+  s_c3ac27537d9516::t_20e378639fabc0 38,140
+test/test_md5.lua
+  s_c1a6716814b827::t_16d9d1b0cc8dd4 1-252
+test/with_tests.lua
+  s_c3ac27537d9516::t_b7c1a9e70ffb2c 13,40
+  s_1ec22ebc39f35c::t_da085283419fbb 14,41
+bench/bench_sha1.lua
+  s_1ec22ebc39f35c::t_3850293e0ac396 1-44
+src/crypto/sha1.lua
+  s_1ec22ebc39f35c::t_be44a4cc1ebf09 1-168
+test/test_sha1.lua
+  s_1ec22ebc39f35c::t_37f4787151d4e5 1-217
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "321915f1f20bdb542cb20203ad36bf781ae2b158",
+  "prompts": {},
+  "sessions": {
+    "s_1ec22ebc39f35c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2b74789d-9910-4a01-bdae-7c025c839ec1",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    },
+    "s_c1a6716814b827": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e17d200c-3cf1-4200-a2eb-d05ad6e0e37b",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    },
+    "s_c3ac27537d9516": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0cc95dd3-7653-4b0b-b4dd-010c4517d2b9",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
