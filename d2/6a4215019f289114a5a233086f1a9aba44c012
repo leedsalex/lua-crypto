@@ -1,0 +1,23 @@
+CLAUDE.md
+  s_83d7d3b407d2bc::t_39f59429c43f53 214-216
+src/crypto/rsa.lua
+  s_83d7d3b407d2bc::t_14d11dde0c339e 517-518,520-521,638-639,654-656
+test/test_rsa.lua
+  s_83d7d3b407d2bc::t_6a730b54c202bd 574,592-603,677-708
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d26a4215019f289114a5a233086f1a9aba44c012",
+  "prompts": {},
+  "sessions": {
+    "s_83d7d3b407d2bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4297bdf7-4e91-4632-b853-e8e49cdf6478",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
