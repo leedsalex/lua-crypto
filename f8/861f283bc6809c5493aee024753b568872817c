@@ -1,0 +1,31 @@
+CLAUDE.md
+  s_83d7d3b407d2bc::t_dde7298f656f63 29,214-216
+README.md
+  s_83d7d3b407d2bc::t_dc8ebdb6080a31 41,231-237
+bench/bench_rsa.lua
+  s_83d7d3b407d2bc::t_3638074551b671 1-20
+run_benchmarks.sh
+  s_83d7d3b407d2bc::t_da779ba7b992ba 14,46
+src/crypto/rsa.lua
+  s_83d7d3b407d2bc::t_d469354bc79918 335-337,341,366-368,374,378,383-386,392-395,399-401,406,411,413-414,416,418-459,461-465,467-475,478-481,483-485,487-609,612-619,621-645,650-690,693-695
+test/test_rsa.lua
+  s_83d7d3b407d2bc::t_0b3583bf9f5d6c 40-197,282-664
+test/with_tests.lua
+  s_83d7d3b407d2bc::t_30c8ec13127893 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f8861f283bc6809c5493aee024753b568872817c",
+  "prompts": {},
+  "sessions": {
+    "s_83d7d3b407d2bc": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "4297bdf7-4e91-4632-b853-e8e49cdf6478",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
