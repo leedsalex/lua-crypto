@@ -1,0 +1,19 @@
+src/crypto/rsa.lua
+  s_f3f5a72e212654::t_52d04c385d8c5d 32-33,276-287,302,392
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "fe86f1f9014a36ff5273ebde02014e05f57fb1fe",
+  "prompts": {},
+  "sessions": {
+    "s_f3f5a72e212654": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "93cdbe47-aef7-464d-bcd7-bf35a94c54a5",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
