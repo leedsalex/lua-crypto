@@ -1,0 +1,21 @@
+README.md
+  s_c3ac27537d9516::t_969b5ae1a12dc7 7
+src/crypto/md5.lua
+  s_c3ac27537d9516::t_20e378639fabc0 38,140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "394eeacce35b514d01c0798f86c60eb46b7010ec",
+  "prompts": {},
+  "sessions": {
+    "s_c3ac27537d9516": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "0cc95dd3-7653-4b0b-b4dd-010c4517d2b9",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
