@@ -1,0 +1,21 @@
+src/crypto/pkcs10.lua
+  s_c1a6716814b827::t_554ab3325f7c0c 421,424,455
+test/test_pkcs10.lua
+  s_c1a6716814b827::t_1e6a619c84295d 13,628-641
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4fc7da2b167dc8d6153a2b202b2a2887473b6c97",
+  "prompts": {},
+  "sessions": {
+    "s_c1a6716814b827": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "e17d200c-3cf1-4200-a2eb-d05ad6e0e37b",
+        "model": "claude-sonnet-5-5-medium"
+      },
+      "human_author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
