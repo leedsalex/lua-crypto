@@ -1,0 +1,14 @@
+test/with_tests.lua
+  h_2d0a122ef2e536 56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26ec1f76c0d5c71dbfd1877b4e77da2f5cc99f6b",
+  "prompts": {},
+  "humans": {
+    "h_2d0a122ef2e536": {
+      "author": "Alex Leeds <alexleeds@hotmail.com>"
+    }
+  }
+}
